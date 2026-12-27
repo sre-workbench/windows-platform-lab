@@ -1,0 +1,18 @@
+# Copy this file to lab.conf (git ignores that one) and change it. The addresses below are examples.
+PVE=root@pve.example          # your Proxmox host, reached with an SSH key
+VM=900                        # a free VM number
+BRIDGE=vmbr1                  # a bridge that knows VLANs
+VLAN=80                       # a network of its own, closed by your firewall
+STORAGE=local-lvm             # needs 120 GB free
+ADDRESS=192.0.2.10            # the fixed address of the server
+PREFIX=24
+GATEWAY=192.0.2.1             # your firewall: also the only DNS server that Windows asks
+KEY=$HOME/.ssh/winlab         # ssh-keygen -t ed25519 -f ~/.ssh/winlab
+COMPANY=Silverparcel          # a made-up company
+DOMAIN=ad.silverparcel.internal
+SHORT=SILVERPARCEL
+MINBUILD=34029                # the server must be at least on build 26100.<this>
+CLOSED="192.0.2.129:22 192.0.2.130:443"  # addresses that Windows must not be able to reach
+AZURE_GROUP=rg-winlab-arc
+AZURE_REGION=francecentral
+AZURE_TAGS="env=lab owner=platform"
